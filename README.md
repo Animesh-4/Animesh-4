@@ -1,114 +1,133 @@
-# Animesh-4
 
-<!-- <p align="center">
-  <a href="https://github.com/Animesh-4" style="text-decoration: none;">
-    <img src="https://avatars.githubusercontent.com/Animesh-4" alt="Animesh's Avatar" width="120" style="border-radius: 50%; border: 4px solid #41FF25;" />
-  </a>
-</p>
+<div align="center">
 
-<h1 align="center" style="margin-top: 10px; font-size: 2.2em; color: #0D1117;">Animesh Toshniwal</h1>
-<p align="center" style="font-size: 1.1em; color: #3A3F44; margin-top: -5px;">
-  <em>Mechanical Engineer ● Data Science & Machine Learning Enthusiast</em>
-</p>
+# `Animesh Toshniwal`
 
-<p align="center" style="margin-top: 15px;">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/ReactJS-61DAFB?style=flat-square&logo=react&logoColor=white" alt="ReactJS" />
-  <img src="https://img.shields.io/badge/Deep_Learning-FF6F61?style=flat-square" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p> -->
+**`< Software Engineer />`**
 
-<!-- <p align="center" style="margin-top: 20px;">
-  <a href="mailto:animeshtoshniwal7@gmail.com" style="margin: 0 8px;">
-    <img src="https://img.shields.io/badge/✉️_Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/animesh-toshniwal-b68a89291/" style="margin: 0 8px;">
-    <img src="https://img.shields.io/badge/🔗_LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Animesh-4" style="margin: 0 8px;">
-    <img src="https://img.shields.io/badge/💼_GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+`Backend Engineering · Real-Time Systems · Problem Solving`
 
+[LinkedIn](https://www.linkedin.com/in/animesh-toshniwal-b68a89291/) · [Email](mailto:animeshtoshniwal0401@gmail.com) · [Repositories](https://github.com/Animesh-4?tab=repositories)
 
+</div>
 
 ---
 
-### 👨‍🎓 About Me
+### `01 // Developer Profile`
 
-Hi! I'm **Animesh Toshniwal**, a Mechanical Engineering student at **Motilal Nehru National Institute of Technology Allahabad**. I am passionate about **data-driven solutions**, **deep learning**, and **web development**.
+```typescript
+class Animesh extends SoftwareEngineer {
+    readonly name = "Animesh Toshniwal";
+    readonly location = "India";
 
-🔍 I enjoy applying:
-- 🧠 Deep learning models for real-world forecasting (e.g., wildfire spread)
-- 💻 Full-stack web development (ReactJS, Firebase, ChartJS)
-- 📊 Data visualization and analysis using Python libraries
+    experience = {
+        company: "FOG Technologies",
+        role: "Software Engineer",
+        since: "July 2026"
+    };
+
+    education = {
+        institute: "MNNIT Allahabad",
+        degree: "B.Tech, Mechanical Engineering",
+        graduation: 2026
+    };
+
+    interests = [
+        "Backend Engineering",
+        "Real-Time Systems",
+        "System Design",
+        "Performance Optimization"
+    ];
+
+    getCurrentFocus(): string[] {
+        return [
+            "Distributed Systems",
+            "Cloud Infrastructure",
+            "Database Optimization",
+            "Scalable Architecture"
+        ];
+    }
+}
+```
+
+### `02 // Technical Stack`
+
+```typescript
+interface TechStack {
+    languages: string[];
+    backend: string[];
+    frontend: string[];
+    databases: string[];
+    computerVision: string[];
+    tools: string[];
+}
+
+const stack: TechStack = {
+    languages: [
+        "C++", "Python", "JavaScript", "TypeScript", "SQL"
+    ],
+    backend: [
+        "Node.js", "Express.js", "REST APIs", "Socket.IO"
+    ],
+    frontend: [
+        "React", "Next.js", "Redux", "Tailwind CSS"
+    ],
+    databases: [
+        "PostgreSQL", "MongoDB", "Prisma", "Drizzle ORM"
+    ],
+    computerVision: [
+        "OpenCV", "YOLO", "PyTorch", "FFmpeg"
+    ],
+    tools: [
+        "Git", "GitHub", "Postman", "Jest", "Supertest"
+    ]
+};
+```
+
+### `03 // Featured Projects`
+
+| Instance | Description | Repository |
+| :--- | :--- | :--- |
+| `new WalletFlow()` | Real-time collaborative financial management | [Source](https://github.com/Animesh-4/WalletFlow) |
+| `new IdentityService()` | Customer identity reconciliation and deduplication API | [Source](https://github.com/Animesh-4/bitespeed-identity-task) |
+| `new EdgeDetectionViewer()` | Native C++ real-time computer vision application | [Source](https://github.com/Animesh-4/RealTime_Edge_Detection_Viewer) |
+| `new EdTechPlatform()` | Full-stack learning management system | [Source](https://github.com/Animesh-4/EdTech) |
+
+### `04 // Engineering Impact`
+
+```typescript
+const professionalImpact = {
+    videoRenderingTime: "-30%",
+    cameraTrackingAccuracy: "80%",
+    troubleshootingTime: "-35%",
+    iterativeReleases: "15+",
+    supportedGameModes: 3
+};
+```
+
+### `05 // Competitive Programming`
+
+```typescript
+const achievements = {
+    leetcode: {
+        title: "Knight",
+        rating: 1886
+    },
+    codeforces: {
+        title: "Pupil",
+        rating: 1387
+    },
+    biweeklyContest162: {
+        globalRank: 206,
+        participants: "~37,000"
+    }
+};
+```
 
 ---
 
-### 🛠️ Skills & Technologies
+<div align="center">
 
-- **Programming Languages**: C/C++, Python, HTML, CSS, JavaScript, SQL  
-- **Frameworks & Libraries**: Swin-Unet, ReactJS, MaterialUI, ChartJS, NumPy, Pandas  
-- **Tools & Platforms**: VS Code, Sublime Text, Jupyter Notebook, Git & GitHub  
-- **Soft Skills**: Communication, Teamwork, Mentorship  
+`while (alive) { learn(); build(); improve(); }`
 
----
-
-### 📚 Education
-
-- **Motilal Nehru National Institute of Technology Allahabad**  
-  *B.Tech. in Mechanical Engineering (2022–2026)*  
-  CPI: 7.17 (till 5th Sem)  
-
-- **Shri Mahesh Public School, Bhilwara**  
-  *12th CBSE (2021–22)*  
-  Percentage: 89.8%  
-
-- **Central Academy Sr. Sec. School**  
-  *10th CBSE (2019–20)*  
-  Percentage: 90%  
-
----
-
-### 🎯 Positions of Responsibility
-
-- **Tech Team Member**, *Aeromodelling Club, MNNIT Allahabad* (Feb 2024)
-  - Mentored the development of a Hand Gesture Controlled Drone under the Aeromodelling Club.
-  - Contributed to hovercraft and drone avionics projects.  
-- **Team Member**, *Aeromodelling Club, Techkriti IIT Kanpur* (Mar 2024)  
-  - Assisted in designing and testing UAV components.
-
----
-
-### 🏆 Achievements
-
-- **Competitive Programming**:  
-  - Codeforces: Pupil (Rating: 1380)  
-  - CodeChef: ★★★ (Rating: 1604)  
-  - LeetCode: Knight (Rating 1886)  
-- **Event Organization**:  
-  - Organized and led the "HoverTrouble" event at Aeromodelling Club, MNNIT Allahabad.  
-
-
----
-
-### 📜 Certifications
-
-- **Supervised Machine Learning: Regression and Classification**, Stanford Online  
-- **IBM – Python 101 for Data Science**  
-- **IBM – Data Analysis with Python**  
-- **IBM – Data Visualization with Python**  
-- **Multirotor Workshop**, Techkriti IIT Kanpur  
-
----
-
-### 📫 Contact Me
- 
-- 📧 Email: [animeshtoshniwal7@gmail.com](mailto:animeshtoshniwal7@gmail.com)  
-- 🔗 GitHub: [github.com/Animesh-4](https://github.com/Animesh-4)  
-- 🔗 LinkedIn: [linkedin.com/in/animesh-toshniwal-b68a89291](https://www.linkedin.com/in/animesh-toshniwal-b68a89291/)  
-
---- -->
-
-
-
+</div>
